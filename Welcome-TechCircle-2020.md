@@ -142,6 +142,8 @@ Fabric Design Center: https://fdc.emc.com/
 
 * Lab guides:
 
+  * Lab HOL-0701-01 OS10 GETTING STARTED. http://docs.democenter.dell.com/guides/HOL-0701-01_-_OS10_-_Getting_Started.pdf
+
 
 * Other links:
 
