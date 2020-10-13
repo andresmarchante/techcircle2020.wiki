@@ -2,6 +2,16 @@
 
 ## In this page we will host any relevant info for this Tech Circle 2020 session
 
+### Organization
+
+Ana Esquinas. Channel Network Sales Specialist.
+
+### Trainers
+
+Andres Marchante. Network Sales Engineer.
+Gonzalo de Antonio. Network Sales Specialist.
+
+
 
 ### Agenda
 
