@@ -47,7 +47,7 @@ _Codename earlybird_
 
 ****2nd Day. Wed Oct 14th (10:00 - 17:00)
 
-Codename tictactoe
+_Codename tictactoe_
 
 * TC_S4_Switching – OS10 Advanced (3h)
   * Leaf Spine best practice
@@ -75,6 +75,8 @@ Codename tictactoe
 ***
 
 ****3rd Day. Thu Oct 15th (10:00 - 14:00)
+
+_Codename fuzzyworld_
 
 * TC_S5 OS10 Automation (45min)
   * Fabric Design Center
@@ -109,24 +111,24 @@ Codename tictactoe
 
 ***
 
-Interesting links:
+## Interesting links:
 
 Democenter: https://democenter.dell.com/
 Fabric Design Center: https://fdc.emc.com/
 
 
-Content links:
+## Content links:
 
-Presentations:
+* Presentations:
 
-Day1
+  * Day1
 
-Day2
+  * Day2
 
-Day3
+  * Day3
 
 
-Lab guides:
+* Lab guides:
 
 
 
