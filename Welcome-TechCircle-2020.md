@@ -5,7 +5,7 @@
 
 ### Agenda
 
-****1st Day. Tue Oct 13th
+****1st Day. Tue Oct 13th (10:00 - 17:00)
 
 _Codename earlybird_
 
@@ -45,7 +45,7 @@ _Codename earlybird_
 ***
 
 
-****2nd Day. Wed Oct 14th
+****2nd Day. Wed Oct 14th (10:00 - 17:00)
 
 Codename tictactoe
 
@@ -74,7 +74,7 @@ Codename tictactoe
 
 ***
 
-****3rd Day. Thu Oct 15th
+****3rd Day. Thu Oct 15th (10:00 - 14:00)
 
 * TC_S5 OS10 Automation (45min)
   * Fabric Design Center
@@ -108,6 +108,29 @@ Codename tictactoe
 
 
 ***
+
+Interesting links:
+
+Democenter: https://democenter.dell.com/
+Fabric Design Center: https://fdc.emc.com/
+
+
+Content links:
+
+Presentations:
+
+Day1
+
+Day2
+
+Day3
+
+
+Lab guides:
+
+
+
+
 
 
 
