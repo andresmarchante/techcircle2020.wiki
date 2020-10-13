@@ -11,7 +11,9 @@ Ana Esquinas. Channel Network Sales Specialist.
 Andres Marchante. Network Sales Engineer.
 Gonzalo de Antonio. Network Sales Specialist.
 
+### Zoom link for sessions:
 
+https://Dell.zoom.us/j/97101963128?pwd=eGdSUnlreVh5UUUyMk9kTCtEWmlmUT09
 
 ### Agenda
 
