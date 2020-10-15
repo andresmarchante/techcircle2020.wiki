@@ -158,4 +158,5 @@ Fabric Design Center: https://fdc.emc.com/
   * Why switching fabrics: https://orangematter.solarwinds.com/2018/03/01/a-case-against-chassis-switching/
   * Why SDN: https://www.sdxcentral.com/networking/sdn/definitions/why-sdn-important/
   * Why Open Networking: https://www.forbes.com/sites/moorinsights/2016/03/31/open-networking-brings-benefits-that-traditional-networking-cant/#61220d5b558e
+  * Ansible doc for OS10: https://infohub.delltechnologies.com/static/media/e5e9373f-a7bc-447c-b261-71e83a253679.pdf
 
