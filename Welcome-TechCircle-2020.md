@@ -145,7 +145,13 @@ Fabric Design Center: https://fdc.emc.com/
   * Lab HOL-0701-01 OS10 GETTING STARTED. http://docs.democenter.dell.com/guides/HOL-0701-01_-_OS10_-_Getting_Started.pdf
   * Lab HOL-0701-02 OS10 ADVANCED. http://docs.democenter.dell.com/guides/HOL-0701-02_-_OS10_-_Advanced.pdf
   * Lab HOL-0712-01 DELL EMC SMART FABRIC SERVICES. http://docs.democenter.dell.com/guides/HOL-0712-01_Dell_EMC_SmartFabric_Services.pdf
+  * Lab HOL-0705-01 FABRIC DESIGN CENTER. http://docs.democenter.dell.com/guides/HOL-0705-01-Fabric_Design_Center.pdf
+  * Lab HOL-0706-01 DEVOPS AND TELEMETRY. http://docs.democenter.dell.com/guides/HOL-0706-01_Dell_EMC_OS10_DevOps_and_Telemetry-DellEMC-Brand.pdf
+  * Lab HOL-0711-01 ANSIBLE NETWORK AUTOMATION. http://docs.democenter.dell.com/guides/HOL-0711-01_-_Ansible_Network_Automation.pdf
 
+* Recommended demos:
+  * Dell EMC OS10 Smart Fabric Services. http://interactivedemos.democenter.dell.com/v2/SmartFabric/index.html
+  * PowerStore X with Smart Fabric Services. http://interactivedemos.democenter.dell.com/v2/PowerStore_X_SFS/index.html
 
 * Other links:
 
